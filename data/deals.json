@@ -1121,6 +1121,19 @@
     "id": "9937f896c7f4"
   },
   {
+    "source": "Melhores Destinos",
+    "title": "Seleção das passagens mais baratas! Voos de ida e volta para Miami a partir de R$ 1.969 com opções a R$ 2.175 no fim de ano",
+    "destination": "Miami",
+    "price_brl": 1969.0,
+    "currency": "BRL",
+    "link": "https://www.melhoresdestinos.com.br/promocao/selecao-das-passagens-mais-baratas-voos-miami-30set26",
+    "image_url": "https://www.melhoresdestinos.com.br/wp-content/uploads/2021/07/miami-eua-capa02-754x396.jpg",
+    "airline": null,
+    "trip_type": "round_trip",
+    "fetched_at": "2026-11-29T09:56:56.001958+00:00",
+    "id": "aaf924b6490e"
+  },
+  {
     "source": "GOL",
     "title": "GOL: São Paulo (GRU) → Mendoza (MDZ) - 25/12/2026 a 31/12/2026",
     "destination": "Mendoza",
@@ -1216,6 +1229,19 @@
     "id": "2a240cabbed9"
   },
   {
+    "source": "Melhores Destinos",
+    "title": "🇺🇸 Costa leste dos EUA! Passagens para Boston ou Nova York a partir de R$ 2.363 ida e volta",
+    "destination": "Boston ou Nova York",
+    "price_brl": 2363.0,
+    "currency": "BRL",
+    "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-nova-york-boston-29-09-26",
+    "image_url": "https://www.melhoresdestinos.com.br/wp-content/uploads/2019/10/passagens-aereas-nova-york-boston-capa2019-01-754x396.jpg",
+    "airline": null,
+    "trip_type": "round_trip",
+    "fetched_at": "2026-11-29T09:56:56.201589+00:00",
+    "id": "1b03ae519f03"
+  },
+  {
     "source": "GOL",
     "title": "GOL: Rio de Janeiro (GIG) → Nova York (JFK) - 28/03/2027 a 11/04/2027",
     "destination": "Nova York",
@@ -1249,25 +1275,6 @@
   },
   {
     "source": "GOL",
-    "title": "GOL: São Paulo (GRU) → Buenos Aires (AEP) - 25/03/2027 a 28/03/2027",
-    "destination": "Buenos Aires",
-    "destination_iata": "AEP",
-    "origin": "São Paulo",
-    "origin_iata": "GRU",
-    "price_brl": 2730.19,
-    "currency": "BRL",
-    "link": "https://www.voegol.com.br/br/voos/GRU/AEP",
-    "image_url": "https://assets.airtrfx.com/media-em/g3/buenos-aires-2-1500px-x-500px.png",
-    "airline": "GOL",
-    "trip_type": "round_trip",
-    "travel_class": "Econômica",
-    "departure_date": "2027-03-25",
-    "return_date": "2027-03-28",
-    "fetched_at": "2026-11-28T03:45:17.355233+00:00",
-    "id": "450cc0c64137"
-  },
-  {
-    "source": "GOL",
     "title": "GOL: Rio de Janeiro (GIG) → Orlando (MCO) - 18/02/2027 a 28/02/2027",
     "destination": "Orlando",
     "destination_iata": "MCO",
@@ -1284,6 +1291,19 @@
     "return_date": "2027-02-28",
     "fetched_at": "2026-11-28T20:47:07.365943+00:00",
     "id": "92cff2a9cfd6"
+  },
+  {
+    "source": "Melhores Destinos",
+    "title": "Espanha 🇪🇸 Passagens aéreas para Madri ou Barcelona a partir de R$ 3.201 ida e volta!",
+    "destination": "Madri ou Barcelona",
+    "price_brl": 3201.0,
+    "currency": "BRL",
+    "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-espanha-madri-barcelona-23-09-26",
+    "image_url": "https://www.melhoresdestinos.com.br/wp-content/uploads/2022/01/madrid-espanha-capa-2022-754x396.jpg",
+    "airline": null,
+    "trip_type": "round_trip",
+    "fetched_at": "2026-11-29T09:56:57.024616+00:00",
+    "id": "b47a38b32cd3"
   },
   {
     "source": "GOL",
@@ -1533,6 +1553,24 @@
   },
   {
     "source": "TAP",
+    "title": "TAP: São Paulo (GRU) → Madri (MAD) - 12/03/2027 a 31/03/2027",
+    "destination": "Madri",
+    "destination_iata": "MAD",
+    "origin": "São Paulo",
+    "origin_iata": "GRU",
+    "price_brl": 3853.0,
+    "currency": "BRL",
+    "link": "https://www.flytap.com/pt_br/ofertas-de-voos-de-ultima-hora",
+    "image_url": "https://assets.airtrfx.com/media-em/tp/madri-1-1500px.jpg",
+    "airline": "TAP",
+    "trip_type": "round_trip",
+    "departure_date": "12/03/2027",
+    "return_date": "31/03/2027",
+    "fetched_at": "2026-11-29T09:57:02.803248+00:00",
+    "id": "8a1c2204e9e4"
+  },
+  {
+    "source": "TAP",
     "title": "TAP: São Paulo (GRU) → Madri (MAD) - 05/03/2027 a 14/03/2027",
     "destination": "Madri",
     "destination_iata": "MAD",
@@ -1623,24 +1661,6 @@
     "return_date": "2027-01-27",
     "fetched_at": "2026-11-28T20:47:07.365962+00:00",
     "id": "31cc950c44dd"
-  },
-  {
-    "source": "TAP",
-    "title": "TAP: São Paulo (GRU) → Madri (MAD) - 08/04/2027 a 22/04/2027",
-    "destination": "Madri",
-    "destination_iata": "MAD",
-    "origin": "São Paulo",
-    "origin_iata": "GRU",
-    "price_brl": 3987.0,
-    "currency": "BRL",
-    "link": "https://www.flytap.com/pt_br/ofertas-de-voos-de-ultima-hora",
-    "image_url": "https://assets.airtrfx.com/media-em/tp/madri-1-1500px.jpg",
-    "airline": "TAP",
-    "trip_type": "round_trip",
-    "departure_date": "08/04/2027",
-    "return_date": "22/04/2027",
-    "fetched_at": "2026-11-28T03:45:17.835901+00:00",
-    "id": "3e8892aa9009"
   },
   {
     "source": "GOL",
@@ -1809,42 +1829,6 @@
     "id": "30196989b4db"
   },
   {
-    "source": "TAP",
-    "title": "TAP: São Paulo (GRU) → Porto (OPO) - 20/03/2027 a 06/04/2027",
-    "destination": "Porto",
-    "destination_iata": "OPO",
-    "origin": "São Paulo",
-    "origin_iata": "GRU",
-    "price_brl": 4429.0,
-    "currency": "BRL",
-    "link": "https://www.flytap.com/pt_br/ofertas-de-voos-de-ultima-hora",
-    "image_url": "https://assets.airtrfx.com/media-em/tp/porto-1-1500px.jpg",
-    "airline": "TAP",
-    "trip_type": "round_trip",
-    "departure_date": "20/03/2027",
-    "return_date": "06/04/2027",
-    "fetched_at": "2026-11-28T03:45:17.835810+00:00",
-    "id": "a9c158506442"
-  },
-  {
-    "source": "TAP",
-    "title": "TAP: São Paulo (GRU) → Lisboa (LIS) - 01/03/2027 a 20/03/2027",
-    "destination": "Lisboa",
-    "destination_iata": "LIS",
-    "origin": "São Paulo",
-    "origin_iata": "GRU",
-    "price_brl": 4479.0,
-    "currency": "BRL",
-    "link": "https://www.flytap.com/pt_br/ofertas-de-voos-de-ultima-hora",
-    "image_url": "https://assets.airtrfx.com/media-em/tp/lisboa-1-1500px.jpg",
-    "airline": "TAP",
-    "trip_type": "round_trip",
-    "departure_date": "01/03/2027",
-    "return_date": "20/03/2027",
-    "fetched_at": "2026-11-28T03:45:17.835280+00:00",
-    "id": "bf9db09ad133"
-  },
-  {
     "source": "GOL",
     "title": "GOL: Rio de Janeiro (RIO) → Oranjestad, Aruba (AUA) - 08/02/2027 a 13/02/2027",
     "destination": "Oranjestad, Aruba",
@@ -1992,24 +1976,6 @@
     "return_date": "2027-05-14",
     "fetched_at": "2026-11-28T20:47:07.366363+00:00",
     "id": "acd25ce9a7aa"
-  },
-  {
-    "source": "TAP",
-    "title": "TAP: Rio de Janeiro (GIG) → Porto (OPO) - 23/04/2027 a 29/04/2027",
-    "destination": "Porto",
-    "destination_iata": "OPO",
-    "origin": "Rio de Janeiro",
-    "origin_iata": "GIG",
-    "price_brl": 5143.0,
-    "currency": "BRL",
-    "link": "https://www.flytap.com/pt_br/ofertas-de-voos-de-ultima-hora",
-    "image_url": "https://assets.airtrfx.com/media-em/tp/porto-1-1500px.jpg",
-    "airline": "TAP",
-    "trip_type": "round_trip",
-    "departure_date": "23/04/2027",
-    "return_date": "29/04/2027",
-    "fetched_at": "2026-11-28T03:45:17.835716+00:00",
-    "id": "9cb1727f6642"
   },
   {
     "source": "GOL",
