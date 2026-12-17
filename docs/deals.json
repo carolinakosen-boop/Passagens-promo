@@ -475,77 +475,6 @@
     "id": "47aa7b23fa99"
   },
   {
-    "source": "Melhores Destinos",
-    "title": "Baixou! Passagens aéreas para Santiago a partir de R$ 968 ida e volta",
-    "destination": "Santiago",
-    "price_brl": 968.0,
-    "currency": "BRL",
-    "link": "https://www.melhoresdestinos.com.br/promocao/chile-passagens-aereas-para-santiago-01dez26",
-    "image_url": "https://www.melhoresdestinos.com.br/wp-content/uploads/2019/02/passagens-aereas-santiago-capa2019-05-754x396.jpg",
-    "airline": null,
-    "trip_type": "round_trip",
-    "fetched_at": "2026-12-16T06:24:26.235739+00:00",
-    "id": "f134e9e16374"
-  },
-  {
-    "source": "Melhores Destinos",
-    "title": "Chile! Passagens para Santiago, Patagônia ou Atacama a partir de R$ 1.192 ida e volta",
-    "destination": "Santiago, Patagônia ou Atacama",
-    "price_brl": 1192.0,
-    "currency": "BRL",
-    "link": "https://www.melhoresdestinos.com.br/promocao/chile-passagens-para-santiago-atacama-patagonia-14set26",
-    "image_url": "https://www.melhoresdestinos.com.br/wp-content/uploads/2024/10/chile-passagens-aereas-santiago-patagonia-atacama-capa-754x396.jpg",
-    "airline": null,
-    "trip_type": "round_trip",
-    "fetched_at": "2026-12-16T06:25:07.631500+00:00",
-    "id": "b0287ade8c17"
-  },
-  {
-    "source": "Melhores Destinos",
-    "title": "Caribe BARATO 🔥 Voos diretos para Punta Cana ou Cancún a partir de R$ 1.306 ida e volta saindo de São Paulo!",
-    "destination": "Punta Cana ou Cancún",
-    "price_brl": 1306.0,
-    "currency": "BRL",
-    "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-caribe-punta-cana-cancun-08-09-26",
-    "image_url": "https://www.melhoresdestinos.com.br/wp-content/uploads/2023/08/pacotes-punta-cana-capa-754x396.jpeg",
-    "airline": null,
-    "trip_type": "round_trip",
-    "fetched_at": "2026-12-16T06:25:18.555788+00:00",
-    "id": "7f9e30b8fc0f"
-  },
-  {
-    "source": "Melhores Destinos",
-    "title": "Argentina! Seleção das passagens mais baratas para Buenos Aires a partir de R$ 1.322",
-    "destination": "Buenos Aires",
-    "price_brl": 1322.0,
-    "currency": "BRL",
-    "link": "https://www.melhoresdestinos.com.br/promocao/argentina-selecao-das-passagens-buenos-aires-07dez26",
-    "image_url": "https://www.melhoresdestinos.com.br/wp-content/uploads/2026/10/capa-buenos-aires-obelisco-754x396.jpg",
-    "airline": null,
-    "trip_type": "unknown",
-    "fetched_at": "2026-12-16T06:23:55.752863+00:00",
-    "id": "4d72cb086ed2"
-  },
-  {
-    "source": "GOL",
-    "title": "GOL: São Paulo (SAO) → Santa Cruz de la Sierra (VVI) - 06/03/2027 a 13/03/2027",
-    "destination": "Santa Cruz de la Sierra",
-    "destination_iata": "VVI",
-    "origin": "São Paulo",
-    "origin_iata": "SAO",
-    "price_brl": 1354.51,
-    "currency": "BRL",
-    "link": "https://www.voegol.com.br/br/voos/SAO/VVI",
-    "image_url": "https://assets.airtrfx.com/media-em/g3/03-1500px-x-500px-5.png",
-    "airline": "GOL",
-    "trip_type": "round_trip",
-    "travel_class": "Econômica",
-    "departure_date": "2027-03-06",
-    "return_date": "2027-03-13",
-    "fetched_at": "2026-12-16T06:25:43.655054+00:00",
-    "id": "81b0e99a7625"
-  },
-  {
     "source": "GOL",
     "title": "GOL: São Paulo (GRU) → Santa Cruz de la Sierra (VVI) - 06/03/2027 a 13/03/2027",
     "destination": "Santa Cruz de la Sierra",
@@ -601,19 +530,6 @@
     "return_date": "2026-12-30",
     "fetched_at": "2026-12-16T23:31:14.924481+00:00",
     "id": "a31a5b2b8984"
-  },
-  {
-    "source": "Melhores Destinos",
-    "title": "Seleção das passagens aéreas mais baratas para Miami a partir de R$ 1.868 ida e volta!",
-    "destination": "Miami",
-    "price_brl": 1868.0,
-    "currency": "BRL",
-    "link": "https://www.melhoresdestinos.com.br/promocao/selecao-de-passagens-aereas-baratas-para-miami-04set26",
-    "image_url": "https://www.melhoresdestinos.com.br/wp-content/uploads/2021/10/miami-beach-eua-capa2-754x396.jpg",
-    "airline": null,
-    "trip_type": "round_trip",
-    "fetched_at": "2026-12-16T06:25:42.639780+00:00",
-    "id": "c82cd3523eb9"
   },
   {
     "source": "GOL",
@@ -709,19 +625,6 @@
     "return_date": "2027-03-15",
     "fetched_at": "2026-12-16T23:31:14.924499+00:00",
     "id": "26b3a77f225b"
-  },
-  {
-    "source": "Melhores Destinos",
-    "title": "Seleção das passagens mais baratas! Voos de ida e volta para Miami a partir de R$ 1.969 com opções a R$ 2.175 no fim de ano",
-    "destination": "Miami",
-    "price_brl": 1969.0,
-    "currency": "BRL",
-    "link": "https://www.melhoresdestinos.com.br/promocao/selecao-das-passagens-mais-baratas-voos-miami-30set26",
-    "image_url": "https://www.melhoresdestinos.com.br/wp-content/uploads/2021/07/miami-eua-capa02-754x396.jpg",
-    "airline": null,
-    "trip_type": "round_trip",
-    "fetched_at": "2026-12-16T06:24:47.177052+00:00",
-    "id": "aaf924b6490e"
   },
   {
     "source": "GOL",
@@ -971,19 +874,6 @@
     "id": "4e67d616ddba"
   },
   {
-    "source": "Melhores Destinos",
-    "title": "🇺🇸 Costa leste dos EUA! Passagens para Boston ou Nova York a partir de R$ 2.363 ida e volta",
-    "destination": "Boston ou Nova York",
-    "price_brl": 2363.0,
-    "currency": "BRL",
-    "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-nova-york-boston-29-09-26",
-    "image_url": "https://www.melhoresdestinos.com.br/wp-content/uploads/2019/10/passagens-aereas-nova-york-boston-capa2019-01-754x396.jpg",
-    "airline": null,
-    "trip_type": "round_trip",
-    "fetched_at": "2026-12-16T06:24:47.219708+00:00",
-    "id": "1b03ae519f03"
-  },
-  {
     "source": "GOL",
     "title": "GOL: São Paulo (GRU) → Santa Cruz de la Sierra (VVI) - 15/01/2027 a 04/03/2027",
     "destination": "Santa Cruz de la Sierra",
@@ -1020,19 +910,6 @@
     "return_date": "2027-02-19",
     "fetched_at": "2026-12-16T17:28:57.878356+00:00",
     "id": "82a62ca1c9d7"
-  },
-  {
-    "source": "Melhores Destinos",
-    "title": "Nova York! Passagens aéreas a partir de R$ 2.679 ida e volta, incluindo voos diretos",
-    "destination": null,
-    "price_brl": 2679.0,
-    "currency": "BRL",
-    "link": "https://www.melhoresdestinos.com.br/promocao/nova-york-bons-precos-voos-2678",
-    "image_url": "https://www.melhoresdestinos.com.br/wp-content/uploads/2022/06/empire-state-building-nova-york-capa-01-754x396.jpg",
-    "airline": null,
-    "trip_type": "round_trip",
-    "fetched_at": "2026-12-16T06:24:36.435403+00:00",
-    "id": "81f5ed7486d0"
   },
   {
     "source": "GOL",
@@ -1225,19 +1102,6 @@
     "id": "4f3b7bd491d2"
   },
   {
-    "source": "Melhores Destinos",
-    "title": "Espanha bom demais! Passagens para Valência, Málaga, Madri e mais destinos por apenas R$ 2.949 ida e volta",
-    "destination": "Valência, Málaga, Madri e mais destinos",
-    "price_brl": 2949.0,
-    "currency": "BRL",
-    "link": "https://www.melhoresdestinos.com.br/promocao/espanha-bom-demais-passagens-para-malaga-madri-08set26",
-    "image_url": "https://www.melhoresdestinos.com.br/wp-content/uploads/2026/09/capa-valencia-espanha-754x396.jpg",
-    "airline": null,
-    "trip_type": "round_trip",
-    "fetched_at": "2026-12-16T06:25:31.712947+00:00",
-    "id": "a1e1dc7069ba"
-  },
-  {
     "source": "GOL",
     "title": "GOL: Rio de Janeiro (GIG) → Salta (SLA) - 17/12/2026 a 01/02/2027",
     "destination": "Salta",
@@ -1276,45 +1140,6 @@
     "id": "bc6e55f23404"
   },
   {
-    "source": "Melhores Destinos",
-    "title": "Portugal! Voos diretos da TAP para Lisboa ou Porto a partir de R$ 3.181 em até 10x sem juros",
-    "destination": "Lisboa ou Porto",
-    "price_brl": 3181.0,
-    "currency": "BRL",
-    "link": "https://www.melhoresdestinos.com.br/promocao/portugal-voos-diretos-da-tap-para-lisboa-23set26",
-    "image_url": "https://www.melhoresdestinos.com.br/wp-content/uploads/2026/09/capa-tap-lisboa-2-754x396.jpg",
-    "airline": "TAP",
-    "trip_type": "unknown",
-    "fetched_at": "2026-12-16T06:24:57.435461+00:00",
-    "id": "6122d116412c"
-  },
-  {
-    "source": "Melhores Destinos",
-    "title": "Espanha 🇪🇸 Passagens aéreas para Madri ou Barcelona a partir de R$ 3.201 ida e volta!",
-    "destination": "Madri ou Barcelona",
-    "price_brl": 3201.0,
-    "currency": "BRL",
-    "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-espanha-madri-barcelona-23-09-26",
-    "image_url": "https://www.melhoresdestinos.com.br/wp-content/uploads/2022/01/madrid-espanha-capa-2022-754x396.jpg",
-    "airline": null,
-    "trip_type": "round_trip",
-    "fetched_at": "2026-12-16T06:24:47.424430+00:00",
-    "id": "b47a38b32cd3"
-  },
-  {
-    "source": "Melhores Destinos",
-    "title": "Portugal! Seleção das passagens mais baratas para Lisboa ou Porto a partir de R$ 3.263",
-    "destination": "Lisboa ou Porto",
-    "price_brl": 3263.0,
-    "currency": "BRL",
-    "link": "https://www.melhoresdestinos.com.br/promocao/portugal-selecao-das-passagens-mais-baratas-para-lisboa-08out26",
-    "image_url": "https://www.melhoresdestinos.com.br/wp-content/uploads/2026/09/capa-porto-portugal-754x396.jpg",
-    "airline": null,
-    "trip_type": "unknown",
-    "fetched_at": "2026-12-16T06:24:47.055831+00:00",
-    "id": "c12accc3c029"
-  },
-  {
     "source": "GOL",
     "title": "GOL: Rio de Janeiro (RIO) → Cancún (CUN) - 08/03/2027 a 13/03/2027",
     "destination": "Cancún",
@@ -1351,25 +1176,6 @@
     "return_date": "2027-03-12",
     "fetched_at": "2026-12-16T17:28:57.878407+00:00",
     "id": "88e9b8fad05c"
-  },
-  {
-    "source": "GOL",
-    "title": "GOL: Rio de Janeiro (GIG) → Assunção (ASU) - 01/01/2027 a 07/01/2027",
-    "destination": "Assunção",
-    "destination_iata": "ASU",
-    "origin": "Rio de Janeiro",
-    "origin_iata": "GIG",
-    "price_brl": 3388.35,
-    "currency": "BRL",
-    "link": "https://www.voegol.com.br/br/voos/GIG/ASU",
-    "image_url": "https://assets.airtrfx.com/media-em/g3/assun%C3%A7%C3%A3o-1-1500px-x-500px.png",
-    "airline": "GOL",
-    "trip_type": "round_trip",
-    "travel_class": "Econômica",
-    "departure_date": "2027-01-01",
-    "return_date": "2027-01-07",
-    "fetched_at": "2026-12-16T06:25:43.915286+00:00",
-    "id": "177219602dd8"
   },
   {
     "source": "GOL",
@@ -1486,19 +1292,6 @@
     "id": "42f3b0dd2f54"
   },
   {
-    "source": "Melhores Destinos",
-    "title": "Portugal! Passagens para Lisboa ou Porto a partir de R$ 3.708 com opções de voos diretos e bagagem despachada",
-    "destination": "Lisboa ou Porto",
-    "price_brl": 3708.0,
-    "currency": "BRL",
-    "link": "https://www.melhoresdestinos.com.br/promocao/portugal-passagens-para-lisboa-04dez26",
-    "image_url": "https://www.melhoresdestinos.com.br/wp-content/uploads/2021/10/lisboa-portugal-capa3-754x396.jpg",
-    "airline": null,
-    "trip_type": "unknown",
-    "fetched_at": "2026-12-16T06:24:05.764164+00:00",
-    "id": "f2ad91998d7b"
-  },
-  {
     "source": "GOL",
     "title": "GOL: São Paulo (SAO) → Orlando (MCO) - 16/02/2027 a 06/03/2027",
     "destination": "Orlando",
@@ -1538,25 +1331,6 @@
   },
   {
     "source": "GOL",
-    "title": "GOL: Rio de Janeiro (RIO) → Punta Cana (PUJ) - 22/02/2027 a 28/02/2027",
-    "destination": "Punta Cana",
-    "destination_iata": "PUJ",
-    "origin": "Rio de Janeiro",
-    "origin_iata": "RIO",
-    "price_brl": 3736.67,
-    "currency": "BRL",
-    "link": "https://www.voegol.com.br/br/voos/RIO/PUJ",
-    "image_url": "https://assets.airtrfx.com/media-em/g3/punta-cana-2-1500px-x-500px.png",
-    "airline": "GOL",
-    "trip_type": "round_trip",
-    "travel_class": "Econômica",
-    "departure_date": "2027-02-22",
-    "return_date": "2027-02-28",
-    "fetched_at": "2026-12-16T06:25:43.655042+00:00",
-    "id": "36f832f596c6"
-  },
-  {
-    "source": "GOL",
     "title": "GOL: Rio de Janeiro (RIO) → Punta Cana (PUJ) - 05/03/2027 a 22/03/2027",
     "destination": "Punta Cana",
     "destination_iata": "PUJ",
@@ -1592,19 +1366,6 @@
     "return_date": "2027-01-17",
     "fetched_at": "2026-12-16T17:29:00.586993+00:00",
     "id": "ef46c776807e"
-  },
-  {
-    "source": "Melhores Destinos",
-    "title": "Voos diretos da Azul para Lisboa, Porto ou Madri a partir de R$ 3.858 saindo de Campinas, Recife e mais cidades!",
-    "destination": "Lisboa, Porto ou Madri",
-    "price_brl": 3858.0,
-    "currency": "BRL",
-    "link": "https://www.melhoresdestinos.com.br/promocao/voos-diretos-da-azul-para-lisboa-porto-02dez26",
-    "image_url": "https://www.melhoresdestinos.com.br/wp-content/uploads/2026/12/capa-azul-lisboa-portugal-754x396.jpg",
-    "airline": "Azul",
-    "trip_type": "unknown",
-    "fetched_at": "2026-12-16T06:24:16.161082+00:00",
-    "id": "aaae53a79337"
   },
   {
     "source": "GOL",
@@ -1866,24 +1627,6 @@
   },
   {
     "source": "TAP",
-    "title": "TAP: São Paulo (GRU) → Lisboa (LIS) - 19/03/2027 a 30/03/2027",
-    "destination": "Lisboa",
-    "destination_iata": "LIS",
-    "origin": "São Paulo",
-    "origin_iata": "GRU",
-    "price_brl": 4564.0,
-    "currency": "BRL",
-    "link": "https://www.flytap.com/pt_br/ofertas-de-voos-de-ultima-hora",
-    "image_url": "https://assets.airtrfx.com/media-em/tp/lisboa-1-1500px.jpg",
-    "airline": "TAP",
-    "trip_type": "round_trip",
-    "departure_date": "19/03/2027",
-    "return_date": "30/03/2027",
-    "fetched_at": "2026-12-16T06:25:44.088428+00:00",
-    "id": "951bcb2b69d1"
-  },
-  {
-    "source": "TAP",
     "title": "TAP: São Paulo (GRU) → Lisboa (LIS) - 02/03/2027 a 16/03/2027",
     "destination": "Lisboa",
     "destination_iata": "LIS",
@@ -1971,23 +1714,5 @@
     "return_date": "07/04/2027",
     "fetched_at": "2026-12-16T17:29:02.199044+00:00",
     "id": "387b5bda7a8a"
-  },
-  {
-    "source": "TAP",
-    "title": "TAP: Rio de Janeiro (GIG) → Porto (OPO) - 04/04/2027 a 18/04/2027",
-    "destination": "Porto",
-    "destination_iata": "OPO",
-    "origin": "Rio de Janeiro",
-    "origin_iata": "GIG",
-    "price_brl": 5659.0,
-    "currency": "BRL",
-    "link": "https://www.flytap.com/pt_br/ofertas-de-voos-de-ultima-hora",
-    "image_url": "https://assets.airtrfx.com/media-em/tp/porto-1-1500px.jpg",
-    "airline": "TAP",
-    "trip_type": "round_trip",
-    "departure_date": "04/04/2027",
-    "return_date": "18/04/2027",
-    "fetched_at": "2026-12-16T06:25:44.088663+00:00",
-    "id": "52db27bddce6"
   }
 ]
